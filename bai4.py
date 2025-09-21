@@ -1,0 +1,5 @@
+st1 = input("Nhập chuỗi: ")
+st2 = input("Enter the word that needs to replace: : ")
+st3 = input("Enter the new word: ")
+st1 = st1.replace(st2, st3)
+print("Chuỗi sau khi thay thế: ", st1)
